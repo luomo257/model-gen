@@ -5,8 +5,8 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/douwen888/gorm-gen/internal/model"
-	"github.com/douwen888/gorm-gen/internal/parser"
+	"github.com/luomo257/model-gen/internal/model"
+	"github.com/luomo257/model-gen/internal/parser"
 )
 
 // InterfaceMethod interface's method

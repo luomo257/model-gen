@@ -6,9 +6,9 @@ import (
 	"regexp"
 	"strings"
 
-	"github.com/douwen888/gorm-gen/field"
-	"github.com/douwen888/gorm-gen/internal/generate"
-	"github.com/douwen888/gorm-gen/internal/model"
+	"github.com/luomo257/model-gen/field"
+	"github.com/luomo257/model-gen/internal/generate"
+	"github.com/luomo257/model-gen/internal/model"
 	"gorm.io/gorm/schema"
 )
 

@@ -10,10 +10,10 @@ import (
 	"gorm.io/gorm/schema"
 	"gorm.io/gorm/utils/tests"
 
-	"github.com/douwen888/gorm-gen/field"
-	"github.com/douwen888/gorm-gen/helper"
-	"github.com/douwen888/gorm-gen/internal/model"
-	"github.com/douwen888/gorm-gen/internal/parser"
+	"github.com/luomo257/model-gen/field"
+	"github.com/luomo257/model-gen/helper"
+	"github.com/luomo257/model-gen/internal/model"
+	"github.com/luomo257/model-gen/internal/parser"
 )
 
 // GetQueryStructMeta generate db model by table name

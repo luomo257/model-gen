@@ -6,7 +6,7 @@ import (
 
 	"gorm.io/gorm"
 
-	"github.com/douwen888/gorm-gen/internal/model"
+	"github.com/luomo257/model-gen/internal/model"
 )
 
 // ITableInfo table info interface

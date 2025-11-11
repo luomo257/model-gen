@@ -19,12 +19,12 @@ import (
 	"gorm.io/gorm"
 	"gorm.io/gorm/schema"
 
-	"github.com/douwen888/gorm-gen/helper"
-	"github.com/douwen888/gorm-gen/internal/generate"
-	"github.com/douwen888/gorm-gen/internal/model"
-	"github.com/douwen888/gorm-gen/internal/parser"
-	tmpl "github.com/douwen888/gorm-gen/internal/template"
-	"github.com/douwen888/gorm-gen/internal/utils/pools"
+	"github.com/luomo257/model-gen/helper"
+	"github.com/luomo257/model-gen/internal/generate"
+	"github.com/luomo257/model-gen/internal/model"
+	"github.com/luomo257/model-gen/internal/parser"
+	tmpl "github.com/luomo257/model-gen/internal/template"
+	"github.com/luomo257/model-gen/internal/utils/pools"
 )
 
 // T generic type

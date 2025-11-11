@@ -11,7 +11,7 @@ import (
 	"gorm.io/gorm/schema"
 	"gorm.io/gorm/utils/tests"
 
-	"github.com/douwen888/gorm-gen/field"
+	"github.com/luomo257/model-gen/field"
 )
 
 func TestConfig(t *testing.T) {

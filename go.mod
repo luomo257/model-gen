@@ -1,4 +1,4 @@
-module github.com/douwen888/gorm-gen
+module github.com/luomo257/model-gen
 
 
 go 1.25

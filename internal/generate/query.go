@@ -9,9 +9,9 @@ import (
 	"gorm.io/gorm"
 	"gorm.io/gorm/schema"
 
-	"github.com/douwen888/gorm-gen/field"
-	"github.com/douwen888/gorm-gen/internal/model"
-	"github.com/douwen888/gorm-gen/internal/parser"
+	"github.com/luomo257/model-gen/field"
+	"github.com/luomo257/model-gen/internal/model"
+	"github.com/luomo257/model-gen/internal/parser"
 )
 
 type FieldParser interface {

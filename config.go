@@ -9,7 +9,7 @@ import (
 	"gorm.io/gorm"
 	"gorm.io/gorm/utils/tests"
 
-	"github.com/douwen888/gorm-gen/internal/model"
+	"github.com/luomo257/model-gen/internal/model"
 )
 
 // GenerateMode generate mode

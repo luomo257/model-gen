@@ -12,9 +12,9 @@ var (
 		"gorm.io/gorm/schema",
 		"gorm.io/gorm/clause",
 		"",
-		"github.com/douwen888/gorm-gen",
-		"github.com/douwen888/gorm-gen/field",
-		"github.com/douwen888/gorm-gen/helper",
+		"github.com/luomo257/model-gen",
+		"github.com/luomo257/model-gen/field",
+		"github.com/luomo257/model-gen/helper",
 		"",
 		"gorm.io/plugin/dbresolver",
 	)

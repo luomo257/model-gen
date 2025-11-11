@@ -3,7 +3,7 @@ package generate
 import (
 	"testing"
 
-	"github.com/douwen888/gorm-gen/internal/parser"
+	"github.com/luomo257/model-gen/internal/parser"
 )
 
 func checkBuildExpr(t *testing.T, SQL string, splitResult, generateResult []string, i *InterfaceMethod) {

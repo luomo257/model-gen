@@ -5,7 +5,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/douwen888/gorm-gen/internal/model"
+	"github.com/luomo257/model-gen/internal/model"
 )
 
 // NewSection create and initialize Sections

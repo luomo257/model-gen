@@ -18,7 +18,7 @@ go get -u github.com/zhangyiming748/gorm-gen
 package main
 
 import (
-	"github.com/douwen888/gorm-gen"
+	"github.com/luomo257/model-gen"
 	"github.com/huandu/xstrings"
 	"gorm.io/driver/mysql"
 	"gorm.io/gorm"

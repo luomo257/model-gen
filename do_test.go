@@ -10,7 +10,7 @@ import (
 	"gorm.io/gorm/clause"
 	"gorm.io/hints"
 
-	"github.com/douwen888/gorm-gen/field"
+	"github.com/luomo257/model-gen/field"
 )
 
 var (
